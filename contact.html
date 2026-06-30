@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — MIRconnections</title>
+<meta name="description" content="Get in touch with MIRconnections in Ikeja, Lagos for event management and fashion enquiries.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a href="#main" class="visually-hidden">Skip to content</a>
+
+<nav class="nav" id="site-nav">
+  <a href="index.html" class="nav__brand" aria-label="MIRconnections home">
+    <img src="assets/logo.svg" alt="">
+    <span class="nav__wordmark">MIR<span>connections</span></span>
+  </a>
+  <ul class="nav__links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html" class="is-active">Contact Us</a></li>
+  </ul>
+  <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main id="main">
+
+  <section class="page-header wrap">
+    <span class="eyebrow reveal">Get in Touch</span>
+    <h1 class="reveal">Let's begin the conversation.</h1>
+    <p class="lede reveal">Whether you are planning a high-profile event or looking to be styled for one, our team is ready to listen.</p>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+
+      <div class="contact-detail reveal">
+        <div class="contact-detail__item">
+          <span class="eyebrow">Visit</span>
+          <p>32 Opebi Avenue,<br>Ikeja, Lagos, Nigeria</p>
+        </div>
+        <div class="contact-detail__item">
+          <span class="eyebrow">Call</span>
+          <a href="tel:+2349053513449">+234 905 351 3449</a>
+        </div>
+        <div class="contact-detail__item">
+          <span class="eyebrow">Email</span>
+          <a href="mailto:hello@mirconnections.com">hello@mirconnections.com</a>
+        </div>
+        <div class="contact-detail__item">
+          <span class="eyebrow">Hours</span>
+          <p>By appointment only</p>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            src="https://maps.google.com/maps?q=32%20Opebi%20Avenue%2C%20Ikeja%2C%20Lagos%2C%20Nigeria&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="Map showing MIRconnections location at 32 Opebi Avenue, Ikeja, Lagos"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <span class="eyebrow">Send an Enquiry</span>
+        <h2 style="margin:1rem 0 2rem;">Tell us what you have in mind.</h2>
+
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+234" autocomplete="tel">
+            </div>
+            <div class="form-field">
+              <label for="interest">I'm enquiring about</label>
+              <input type="text" id="interest" name="interest" placeholder="Event management or fashion">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your occasion or styling needs…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-solid">Send Enquiry <span class="btn-arrow">→</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <a href="index.html" class="footer__brand">
+          <img src="assets/logo.svg" alt="">
+          <span>MIRconnections</span>
+        </a>
+        <p class="footer__about">A Lagos-based house of event management and curated fashion, for those who expect nothing less than exceptional.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#services">Event Management</a></li>
+          <li><a href="index.html#services">Fashion</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>32 Opebi Avenue, Ikeja, Lagos</li>
+          <li><a href="tel:+2349053513449">+234 905 351 3449</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> MIRconnections. All rights reserved.</span>
+      <span>Lagos, Nigeria</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
